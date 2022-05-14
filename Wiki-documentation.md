@@ -11,8 +11,4 @@ System must encrypt user's password and store it safely.
 ![Music_Salon-2022-05-14_10-49](https://user-images.githubusercontent.com/23105530/168416433-1753af87-d01b-45e3-bf36-c796f819ddeb.png)
 Database SQL-file: https://github.com/fpmi-tp2022/labrabota5t1-enjoyers/blob/8f6fabf419119c056117bb976bb220db1766f33e/src/Music_Salon3.0.db.sql.
 ## Project's presentation:
-ссылка на презентацию проекта, в которой 
-должно
-быть отражено распределение задач в команде, требования к приложению,
-схема базы данных, как была организовано работа с репозиторием и
-проектом и др.
+https://docs.google.com/document/d/1YVR3rgrBDUJglm3AR2jwAujGfPGY6DGkrwGNs6U5QOs/edit
