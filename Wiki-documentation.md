@@ -9,7 +9,7 @@ System must be compatible with Windows, Linux.
 System must encrypt user's password and store it safely.
 ## Database scheme: 
 ![Music_Salon-2022-05-14_10-49](https://user-images.githubusercontent.com/23105530/168416433-1753af87-d01b-45e3-bf36-c796f819ddeb.png)
-Database 'SQL'-file: https://github.com/fpmi-tp2022/labrabota5t1-enjoyers/blob/8f6fabf419119c056117bb976bb220db1766f33e/src/Music_Salon3.0.db.sql.
+Database SQL-file: https://github.com/fpmi-tp2022/labrabota5t1-enjoyers/blob/8f6fabf419119c056117bb976bb220db1766f33e/src/Music_Salon3.0.db.sql.
 ## Project's presentation:
 ссылка на презентацию проекта, в которой 
 должно
